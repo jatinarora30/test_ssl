@@ -221,7 +221,3 @@ If you use this work, please cite:
   note   = {GitHub repository}
 }
 ```
-
-## License
-
-Add a license (e.g. MIT or Apache-2.0) in a `LICENSE` file before publishing.
