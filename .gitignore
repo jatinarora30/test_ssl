@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# keep the placeholder file, but never commit a real key:
+#   git update-index --skip-worktree core/api.txt
